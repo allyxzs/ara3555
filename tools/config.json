@@ -1,0 +1,33 @@
+{
+ "n": 3555,
+ "name": "Macro Photography Shoot Planner",
+ "function": "plans a macro frames session: total time with buffer, frames per setup and shooting pace",
+ "palette": "#84cc16",
+ "layout": "grid",
+ "port": 35550,
+ "defaults": [
+  80.0,
+  6.0,
+  15.0,
+  20.0
+ ],
+ "result": [
+  108.0,
+  13.33,
+  18.0,
+  44.44
+ ],
+ "inputs": [
+  "Frames planned",
+  "Setups / scenes",
+  "Minutes per setup",
+  "Buffer (%)"
+ ],
+ "outputs": [
+  "Session minutes (with buffer)",
+  "Frames per setup",
+  "Buffer minutes",
+  "Frames per hour"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"52\" r=\"18\" fill=\"none\" stroke=\"#84cc16\" stroke-width=\"8\"/><path d=\"M60 34 #84cc1650 16 32 12 20 20 #84cc1628 34 44 40 60 38 M60 34 #84cc1670 16 88 12 100 20 #84cc1692 34 76 40 60 38 M60 70 V108\" fill=\"none\" stroke=\"#84cc16\" stroke-width=\"6\"/></svg>"
+}
